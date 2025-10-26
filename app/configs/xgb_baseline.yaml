@@ -1,0 +1,14 @@
+
+dataset:
+  path: app/data/processed/mmasd_features.csv
+  target: y
+model:
+  params:
+    max_depth: 4
+    eta: 0.1
+    n_estimators: 300
+    subsample: 0.9
+    colsample_bytree: 0.9
+output:
+  model_path: app/artifacts/model.pkl
+  metrics_path: app/artifacts/metrics.csv

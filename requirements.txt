@@ -1,0 +1,14 @@
+
+pandas
+numpy
+scikit-learn
+xgboost
+pyyaml
+joblib
+matplotlib
+shap
+streamlit
+qdrant-client
+huggingface-hub
+requests
+python-dotenv
