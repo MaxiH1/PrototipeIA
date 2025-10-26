@@ -2,8 +2,8 @@
 import pandas as pd
 import joblib
 
-MODEL_PATH = "app/artifacts/model.pkl"
-DATA_PATH = "app/data/processed/mmasd_features.csv"
+MODEL_PATH = "model.pkl"
+DATA_PATH = "mmasd_features.csv"
 
 model = joblib.load(MODEL_PATH)
 df = pd.read_csv(DATA_PATH)
